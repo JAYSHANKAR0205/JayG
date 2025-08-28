@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube AI Analyzer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>🎥 YouTube AI Analyzer</h1>
+            <p class="subtitle">Analyze transcripts with AI insights</p>
+        </header>
+
+        <div class="main-content">
+            <div class="status-section">
+                <div class="status-indicator" id="statusIndicator">
+                    <span class="status-dot"></span>
+                    <span class="status-text">Ready</span>
+                </div>
+            </div>
+
+            <div class="action-buttons">
+                <button id="analyzeBtn" class="btn btn-primary">
+                    🔍 Analyze Current Video
+                </button>
+                <button id="clearBtn" class="btn btn-secondary">
+                    🗑️ Clear Data
+                </button>
+            </div>
+
+            <div class="video-info" id="videoInfo" style="display: none;">
+                <h3>📺 Current Video</h3>
+                <div class="video-details">
+                    <p><strong>Title:</strong> <span id="videoTitle">-</span></p>
+                    <p><strong>Channel:</strong> <span id="videoChannel">-</span></p>
+                    <p><strong>Duration:</strong> <span id="videoDuration">-</span></p>
+                </div>
+            </div>
+
+            <div class="qa-section" id="qaSection" style="display: none;">
+                <h3>❓ Ask Questions</h3>
+                <div class="input-group">
+                    <input type="text" id="questionInput" placeholder="Ask about the video content..." class="input-field">
+                    <button id="askBtn" class="btn btn-primary">Ask</button>
+                </div>
+                <div class="answer-display" id="answerDisplay"></div>
+            </div>
+
+            <div class="transcript-section" id="transcriptSection" style="display: none;">
+                <h3>📝 Transcript</h3>
+                <div class="transcript-content" id="transcriptContent"></div>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p>Powered by Ollama & LangChain</p>
+        </footer>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
